@@ -207,6 +207,14 @@ body{font-family:Arial,Helvetica,sans-serif}
 .new-photo-window{min-height:345px}
 @media(max-width:1050px){.new-photo-pane{min-height:360px}.new-photo-window{min-height:300px}}
 @media(max-width:680px){.new-photo-pane{min-height:320px}.new-photo-window{min-height:270px}}
+
+/* Ajuste de continuidade visual entre Diferenciais e Avaliações */
+section.section.difference-section{padding-bottom:34px}
+section.section.proof-v3{padding-top:34px;padding-bottom:65px;background:#fff}
+.proof-v3-intro{position:static!important;top:auto;z-index:auto;background:transparent!important;box-shadow:none!important;border:0!important;padding:0;margin:0 auto 30px;max-width:100%}
+.proof-v3-intro .section-title{margin-bottom:12px}
+.proof-v3-intro .section-sub{margin:0 auto;color:#596779}
+@media(max-width:660px){section.section.difference-section{padding-bottom:22px}section.section.proof-v3{padding-top:26px;padding-bottom:48px}}
 </style></head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -260,7 +268,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 <div class="about-panel"><i aria-hidden="true" class="fas fa-shield-alt"></i><h3>Sua porta funcionando. Seu comércio mais tranquilo.</h3><p>Da manutenção ao projeto de uma nova porta de aço, buscamos unir cuidado com o serviço, orientação clara e atendimento próximo do cliente.</p></div>
 </div>
 </section>
-<section aria-labelledby="diff-title" class="section">
+<section aria-labelledby="diff-title" class="section difference-section">
 <div class="container">
 <h2 class="section-title" id="diff-title">DIFERENCIAIS</h2>
 <p class="section-sub">Alguns compromissos que fazem parte da nossa forma de atender.</p>
@@ -273,7 +281,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 </div>
 </section><section aria-label="Avaliações e localização da Escobar Serralheria" class="section proof proof-v3" id="avaliacoes">
 <div class="container proof-v3-container">
-<header class="proof-v3-intro"><h2 class="section-title">AVALIAÇÕES E LOCALIZAÇÃO</h2><p class="section-sub">Veja onde estamos e conheça a experiência de nossos clientes.</p></header>
+<div class="proof-v3-intro"><h2 class="section-title">AVALIAÇÕES E LOCALIZAÇÃO</h2><p class="section-sub">Veja onde estamos e conheça a experiência de nossos clientes.</p></div>
 <div class="proof-v3-layout">
 <div aria-label="Perfil da empresa e mapa real do Google" class="maps-pane">
 <div class="maps-company">
@@ -308,7 +316,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 <div class="container"><div class="footer-grid-v2 footer-locations-compact" id="footer-comparacao"><div class="footer-col"><div class="footer-logo"><img alt="Serralheria Escobar" class="footer-logo-image" height="105" src="imagens/logo-escobar-serralheria.png" width="270"/></div><p>Conserto, manutenção e instalação de portas de aço.</p><p><i aria-hidden="true" class="fab fa-whatsapp"></i> <a href="https://wa.me/5521994339821" rel="noopener noreferrer" target="_blank">(21) 99433-9821</a></p><p><i aria-hidden="true" class="fas fa-location-dot"></i> Rua Saint Roman, 60, Loja 9, Copacabana, Rio de Janeiro - RJ</p><p><i aria-hidden="true" class="fas fa-clock"></i> Plantão emergencial 24 horas, inclusive domingos e feriados.</p></div><div class="footer-col"><h3>ZONA SUL</h3><ul><li>Copacabana</li><li>Ipanema</li><li>Leblon</li><li>Botafogo</li><li>Flamengo</li><li>Laranjeiras</li><li>Gávea</li><li>Jardim Botânico</li><li>Humaitá</li><li>Leme</li><li>Catete</li><li>Lagoa</li></ul><p class="compact-area">Copacabana, Ipanema, Leblon, Botafogo, Flamengo, Laranjeiras, Gávea, Jardim Botânico, Humaitá, Leme, Catete, Lagoa.</p></div><div class="footer-col"><h3>GRANDE TIJUCA E ZONA NORTE</h3><ul><li>Tijuca</li><li>Vila Isabel</li><li>Grajaú</li><li>Maracanã</li><li>Andaraí</li><li>Méier</li><li>Madureira</li><li>Ilha do Governador</li><li>Ramos</li><li>Penha</li><li>Bonsucesso</li><li>Olaria</li></ul><p class="compact-area">Tijuca, Vila Isabel, Grajaú, Maracanã, Andaraí, Méier, Madureira, Ilha do Governador, Ramos, Penha, Bonsucesso, Olaria.</p></div><div class="footer-col"><h3>ZONA OESTE E GRANDE RIO</h3><ul><li>Barra da Tijuca</li><li>Jacarepaguá</li><li>Recreio dos Bandeirantes</li><li>Campo Grande</li><li>Taquara</li><li>Freguesia</li><li>Niterói</li><li>São Gonçalo</li><li>Duque de Caxias</li><li>Nova Iguaçu</li></ul><p class="compact-area">Barra da Tijuca, Jacarepaguá, Recreio dos Bandeirantes, Campo Grande, Taquara, Freguesia, Niterói, São Gonçalo, Duque de Caxias, Nova Iguaçu.</p></div></div><p class="test-note">Atendemos em todo o Rio de Janeiro e Grande Rio. Consulte a disponibilidade do plantão para sua região.</p><p class="copyright">© 2026 Escobar Serralheria. Todos os direitos reservados.</p></div>
 </footer>
 <a aria-label="Falar com a Escobar pelo WhatsApp" class="floating-wa" href="https://wa.me/5521994339821?text=Ol%C3%A1%2C%20estava%20no%20site%20da%20Escobar%20e%20gostaria%20de%20falar%20com%20voc%C3%AAs." rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>if(document.getElementById('year'))document.getElementById('year').textContent = new Date().getFullYear();</script>
 <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"Escobar Portas de Aço","telephone":"+5521994339821","description":"Conserto, manutenção, fabricação e instalação de portas de aço de enrolar no Rio de Janeiro.","address":{"@type":"PostalAddress","streetAddress":"Rua Saint Roman, 60 - Loja 9","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"22071-060","addressCountry":"BR"},"areaServed":["Copacabana","Ipanema","Leblon","Botafogo","Flamengo","Laranjeiras","Gávea","Jardim Botânico","Rio de Janeiro"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}
   </script>
